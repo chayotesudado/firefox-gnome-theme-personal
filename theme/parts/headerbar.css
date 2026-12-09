@@ -8,24 +8,6 @@
 	padding: var(--gnome-toolbar-padding) calc(var(--gnome-toolbar-padding) / 2) !important;
 }
 
-/* Add private window headerbar indicator.
- * Clipping at the top and bottom edge is
- * intentional, mimicking GNOME Web  */
-:root[privatebrowsingmode="temporary"] #nav-bar toolbarspring:first-of-type:before {
-	background: var(--gnome-icon-eye-not-looking-symbolic) no-repeat;
-	background-size: 64px 64px;
-	content: "";
-	display: block;	
-	position: absolute;
-	width: 64px;
-	height: 64px;
-	top: 0;
-	transform: translate(15px, -9px);
-	fill: var(--gnome-window-color) !important;
-	fill-opacity: 0.15 !important;
-	-moz-context-properties: fill, fill-opacity;
-  }
-
 /* Hide tabsbar default private browsing indicators. Nova swaps the labeled
  * one for an icon-only button, which would keep a hidden single tab's bar up. */
 .private-browsing-indicator-with-label,
